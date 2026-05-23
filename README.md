@@ -33,9 +33,14 @@ The Agentmail TypeScript library provides convenient access to the Agentmail API
 npm i -s agentmail
 ```
 
-## Reference
+## Quick Start
 
-A full reference for this library is available [here](https://github.com/agentmail-to/agentmail-node/blob/HEAD/./reference.md).
+```typescript
+import { AgentMailClient } from "agentmail";
+
+const client = new AgentMailClient({ apiKey: "YOUR_API_KEY" });
+await client.inboxes.create();
+```
 
 ## Usage
 
@@ -45,7 +50,7 @@ Instantiate and use the client with the following:
 import { AgentMailClient } from "agentmail";
 
 const client = new AgentMailClient({ apiKey: "YOUR_API_KEY" });
-await client.inboxes.create(undefined);
+await client.inboxes.create();
 ```
 
 ## Environments
