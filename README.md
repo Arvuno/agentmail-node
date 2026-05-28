@@ -691,3 +691,7 @@ On the other hand, contributions to the README are always very welcome!
 
 ## Contributing
 PRs welcome!
+
+## Contributing
+
+PRs welcome!
